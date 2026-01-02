@@ -16,7 +16,7 @@
     "e2e:open": "start-server-and-test dev http://localhost:3000 cy:open"
   },
   "dependencies": {
-    "next": "15.1.6",
+    "next": "15.1.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-icons": "^5.4.0",
